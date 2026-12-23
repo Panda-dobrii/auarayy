@@ -583,7 +583,15 @@ const DENIED_TEXT =
   "Доступ к месту запрещен. Разрешите его: значок слева " +
   "от адреса → местоположение → «Разрешить» — и обновите страницу.";
 
+const HTTPS_TEXT =
+  "Место можно узнать только на https или localhost. " + "Откройте сайт по адресу github.io.";
+
 async function showHere() {
+  if (!window.isSecureContext) {
+    console.log("не безопасный контекст: геолокации нет");
+    show("Рядом со мной", message(HTTPS_TEXT, "error"));
+    return;
+  }
   const state = await permissionState(); // спросим, только если нужно
   if (state === "granted") {
     locate(); // уже разрешили раньше — сразу определяем
