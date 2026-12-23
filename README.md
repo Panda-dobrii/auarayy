@@ -16,6 +16,12 @@
 - Определение местоположения — «Рядом»;
 - Адаптация под мобильные устройства.
 
+## Что посмотреть
+
+- [Погода в Астане](https://panda-dobrii.github.io/auarayy/#/city/astana)
+- [Астана на 7 дней](https://panda-dobrii.github.io/auarayy/#/week/astana)
+- [Погода рядом со мной](https://panda-dobrii.github.io/auarayy/#/here)
+
 ## Данные
 
 [Open-Meteo](https://open-meteo.com/) — бесплатно и без ключа, CC BY 4.0.
