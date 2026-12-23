@@ -1,7 +1,7 @@
 // ui.js — помощники вывода: элементы, экран, сообщения
 
 // ===== Элементы =====
-const view = document.querySelector('#view');
+const view = document.querySelector("#view");
 
 // ===== Помощники вывода — готово =====
 // el('p', 'note', 'Текст') — новый элемент с классом и текстом
@@ -18,20 +18,21 @@ export function el(tag, className, text) {
 
 // show('Заголовок', узел1, узел2…) — заменить экран целиком
 export function show(title, ...nodes) {
-  view.innerHTML = '';
-  view.append(el('h2', 'view-title', title), ...nodes);
+  document.title = `${title} — Ауа райы`;
+  view.innerHTML = "";
+  view.append(el("h2", "view-title", title), ...nodes);
 }
 
 export function message(text, kind) {
-  return el('p', `message ${kind || ''}`, text);
+  return el("p", `message ${kind || ""}`, text);
 }
 
 // Кнопка «Повторить» — заново открывает текущий экран
 export function retryButton() {
-  const btn = el('button', 'btn', 'Повторить');
+  const btn = el("button", "btn", "Повторить");
   // router живет в main.js — просим его перерисовать экран событием
-  btn.addEventListener('click', () => {
-    window.dispatchEvent(new Event('hashchange'));
+  btn.addEventListener("click", () => {
+    window.dispatchEvent(new Event("hashchange"));
   });
   return btn;
 }
