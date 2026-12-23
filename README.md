@@ -22,6 +22,12 @@
 - [Астана на 7 дней](https://panda-dobrii.github.io/auarayy/#/week/astana)
 - [Погода рядом со мной](https://panda-dobrii.github.io/auarayy/#/here)
 
+## Экраны
+
+<img src="images/screen-city.png" width="240" alt="Астана">
+<img src="images/screen-week.png" width="240" alt="7 дней">
+<img src="images/screen-here.png" width="240" alt="Рядом">
+
 ## Данные
 
 [Open-Meteo](https://open-meteo.com/) — бесплатно и без ключа, CC BY 4.0.
